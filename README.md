@@ -50,7 +50,7 @@ The output is the spoken text and its clauses, each with a speed and a pause. Th
 
 ## Licence
 
-[MIT](LICENSE). Much of the code was written by AI coding agents (Claude Code and Codex) under my direction.
+[MIT](LICENSE).
 
 ## По-русски
 
