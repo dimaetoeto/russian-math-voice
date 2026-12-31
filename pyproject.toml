@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "russian-math-voice"
+version = "0.1.0"
+description = "Prepares Russian maths sentences for text-to-speech: letters, stress, pauses, best take"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{name = "Dmitry Shmyrov"}]
+dependencies = ["numpy", "PyYAML>=6", "num2words>=0.5.13"]
+
+[project.optional-dependencies]
+stress = ["ruaccent==1.5.8.3", "onnxruntime"]
+takes = ["torch", "speechbrain", "faster-whisper>=1.0", "scipy", "soundfile"]
+
+[project.scripts]
+russian-math-voice = "russian_math_voice.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
