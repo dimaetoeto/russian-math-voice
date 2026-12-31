@@ -40,7 +40,7 @@ The output is the spoken text and its clauses, each with a speed and a pause. Th
 
 - Comments in the code are mostly in Russian, like the texts it works with.
 - The rules were tuned by ear for one voice. Check them on yours.
-- `takes.py` needs a CUDA GPU. I use it on rented machines, and the tests here cover only its text functions.
+- `takes.py` needs a CUDA GPU. I ran it in Google Colab, and the tests here cover only its text functions.
 - Digits become words in the nominative case. Write "двух точек" yourself if you need another case.
 - Clone only your own voice or a voice whose owner agreed.
 
